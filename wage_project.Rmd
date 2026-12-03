@@ -88,7 +88,7 @@ The nine predictor groups are age, sex, race, education, usual weekly hours, occ
 
 Race is grouped into White; Black; American Indian or Alaska Native; Asian or Pacific Islander; and other or multiracial. Education has six levels: less than high school, high school, some college, associate degree, bachelor's degree, and graduate degree. Occupations use the 22 civilian groups in the Census detailed occupation recode. Industry is an analytical 19-sector aggregation of Census headings, combining finance/insurance with real estate/rental/leasing while retaining management of companies as a separate sector. This is not an official 19-category CPS recode. Exact occupation and industry ranges are provided in the project's mapping CSVs and follow the official classification documentation [@census2024]. State includes the 50 states and the District of Columbia; month has 12 levels.
 
-Treatment coding gives **112 predictor columns** for the linear models, plus an intercept. Tree methods use the same information as nine inputs with native categorical handling. We use the grouped specification proposed in the research proposal. We do not fit the alternative, roughly 850-column detailed-code specification, so our conclusions concern the grouped representation.
+Treatment coding gives **112 predictor columns** for the linear models, plus an intercept. Tree methods use the same information as nine inputs with native categorical handling. Our comparison therefore evaluates complete prediction pipelines, including their categorical encodings. Native factor handling, including the forest's training-sample ordering of unordered categories, can affect the splits considered for predictors with many categories, such as state. The observed performance differences cannot be attributed to model family alone because the separate contribution of encoding is not identified by this comparison. We use the grouped specification proposed in the research proposal. We do not fit the alternative, roughly 850-column detailed-code specification, so our conclusions concern the grouped representation.
 
 The weight `EARNWT` is used for descriptive summaries and supplementary weighted evaluation. Primary model fitting, cross-validation, and test MSE are unweighted, consistently targeting average prediction error across the observed sample. We do not interpret this as a survey-weighted optimization for the national population. IDs, weights, data-split labels, duplicate wage variables, raw wage codes, and wage-derived flags are excluded from the predictors.
 
@@ -98,6 +98,8 @@ The weight `EARNWT` is used for descriptive summaries and supplementary weighted
 st <- data.frame(Variable=rownames(res$summary_table),res$summary_table,row.names=NULL)
 tab(st,"Earnings-weighted descriptive statistics for the common main sample (N = 46,217).",digits=2)
 ```
+
+*Note:* Means, standard deviations, and medians use `EARNWT`. Min and Max are the observed sample extrema; because all earnings weights are positive, weighting does not change these extrema.
 
 The earnings-weighted mean wage is $`r fmt(res$summary_table[1,"Mean"],2)`, above the median of $`r fmt(res$summary_table[1,"Median"],2)`, consistent with a right-skewed wage distribution. Mean weekly hours are `r fmt(res$summary_table[4,"Mean"],1)`, while the median is `r fmt(res$summary_table[4,"Median"],0)`. The earnings-weighted female share is `r fmt(100*res$female_share,1)` percent. Weighted standard deviations here describe dispersion, using $\sqrt{\sum_i w_i(x_i-\bar x_w)^2/\sum_iw_i}$; they are not complex-survey standard errors.
 
@@ -213,6 +215,13 @@ names(sg) <- c("Group","N","OLS MSE","Selected-model MSE")
 tab(sg,"Descriptive test MSE by sex and education. Groups differ in sample size and wage composition.",digits=c(NA,0,4,4))
 ```
 
+```{r education-diagnostics, include=FALSE}
+education_log_variance <- sapply(levels(test$education),function(g) var(test$log_wage[test$education==g]))
+education_topcode_share <- sapply(levels(test$education),function(g) mean(test$wage_topcode_status[test$education==g]!="not_flagged"))
+```
+
+Test MSE rises across the education groups in Table 6, alongside greater dispersion in log wages. The test-sample log-wage variance is `r fmt(education_log_variance["High school"],3)` for high school graduates and `r fmt(education_log_variance["Graduate degree"],3)` for workers with graduate degrees. The share with a derived topcode flag also rises from `r fmt(100*education_topcode_share["High school"],1)` percent to `r fmt(100*education_topcode_share["Graduate degree"],1)` percent. Higher absolute MSE can therefore coexist with a more variable wage distribution, while topcoding changes the observed upper tail. These patterns provide context for the education gradient in prediction error; they do not establish how much wage dispersion or topcoding causes the differences.
+
 Subgroup errors help identify uneven predictive accuracy, but neither equal nor unequal MSE is a complete fairness assessment. Sex and race are included as observed covariates for this research comparison; their predictive use does not justify wage-setting decisions or establish discrimination effects.
 
 # Limitations and conclusion
@@ -227,7 +236,7 @@ Within these limits, `r test_best$Model` has the lowest realized test MSE, `r fm
 
 # Reproducibility appendix
 
-The submitted project includes this R Markdown paper, the complete analysis script, explicit code mappings, aggregate CV results, and the supplied input data in the local hand-in folder. The public GitHub repository contains code and aggregate outputs; person-level data and individual predictions are excluded. The data-file MD5 checksum is `r res$data_md5`. All reported numbers are calculated from executed code. Result caches are reused only when analysis code, input checksums, and package versions match; deleting caches or using `--force` reruns the fitting procedure.
+The submitted project includes this R Markdown paper, the complete analysis script, explicit code mappings, aggregate CV results, and the supplied input data in the local hand-in folder. The [public GitHub repository](https://github.com/yunshuc2/AML-final-project) contains code and aggregate outputs; person-level data and individual predictions are excluded. The data-file MD5 checksum is `r res$data_md5`. All reported numbers are calculated from executed code. Result caches are reused only when analysis code, input checksums, and package versions match; deleting caches or using `--force` reruns the fitting procedure.
 
 The executable entry point is:
 
