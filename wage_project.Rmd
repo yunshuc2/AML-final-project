@@ -1,0 +1,270 @@
+---
+title: "Predicting Hourly Wages in the United States Using Machine Learning"
+author: "Yunshu Cao, Yinuo Huang, Siqi Lyu"
+date: "December 3, 2026"
+output:
+  html_document:
+    theme: null
+    css: paper.css
+    self_contained: true
+    fig_caption: true
+    toc: false
+  pdf_document:
+    latex_engine: pdflatex
+    fig_caption: true
+    number_sections: true
+fontsize: 11pt
+geometry: margin=1in
+bibliography: references.bib
+link-citations: true
+colorlinks: true
+header-includes:
+  - \usepackage{booktabs}
+  - \usepackage{float}
+  - \setlength{\emergencystretch}{3em}
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=FALSE,warning=FALSE,message=FALSE,fig.width=7,fig.height=3.6,fig.align="center",fig.path="figures/",dpi=180,out.width="100%",fig.pos="H")
+source("R/analysis.R")
+res <- run_analysis()
+library(ggplot2)
+theme_set(theme_minimal(base_size=11)+theme(panel.grid.minor=element_blank(),plot.title=element_text(face="bold",color="#173b50"),plot.subtitle=element_text(size=10),axis.title=element_text(color="#173b50"),legend.position="bottom"))
+ink <- "#1e5971"; accent <- "#c16d38"
+fmt <- function(x,n=4) formatC(x,digits=n,format="f")
+int <- function(x) format(x,big.mark=",",scientific=FALSE,trim=TRUE)
+tab <- function(x,caption=NULL,digits=4,row.names=FALSE) {
+  if(knitr::is_latex_output()) {
+    out <- knitr::kable(x,format="latex",caption=caption,digits=digits,row.names=row.names,booktabs=TRUE,longtable=FALSE,position="H")
+    knitr::asis_output(paste0("\\begingroup\\small\n",out,"\n\\endgroup"))
+  } else knitr::kable(x,format="html",caption=caption,digits=digits,row.names=row.names)
+}
+cmp <- res$comparison
+best <- cmp[cmp$Model==res$cv_winner,]
+test_best <- cmp[which.min(cmp$Test_MSE),]
+weighted_best <- cmp[which.min(cmp$Weighted_test_MSE),]
+test <- res$test
+main <- rbind(res$train,res$test)
+imp <- res$importance
+label_map <- c(age="Age",sex="Sex",race="Race",education="Education",weekly_hours="Weekly hours",occupation="Occupation",industry="Industry",state="State",month="Survey month")
+imp$Label <- unname(label_map[imp$Variable])
+```
+
+# Abstract {-}
+
+Which machine learning method most accurately predicts the hourly wages of U.S. hourly-paid workers from their personal and job characteristics? We compare ordinary least squares, lasso, ridge regression, a regression tree, random forests, and gradient boosting using 2024 Current Population Survey data obtained through IPUMS CPS. The common sample contains 46,217 person-month observations of hourly-paid workers ages 16–64 with valid wages and weekly hours. We preserve a fixed 80/20 training/test split and select tuning parameters through five-fold cross-validation within the training sample. The response is log hourly wage. `r res$cv_winner` has the lowest cross-validation MSE. Its test MSE is `r fmt(best$Test_MSE)`, compared with `r fmt(cmp$Test_MSE[1])` for OLS, a `r fmt(best$Improvement_vs_OLS_pct,1)` percent reduction. Its test $R^2$ is `r fmt(best$Test_R2,3)`. Grouped permutation diagnostics identify `r tolower(paste(imp$Label[1:3],collapse=", "))` as the three most useful predictor groups for this fitted model. The results describe predictive performance for the observed public-use wage measure and selected sample; they do not identify causal effects on wages.
+
+\newpage
+
+# Introduction
+
+Hourly pay is an important part of the U.S. labor market. In 2024, 80.3 million workers ages 16 and older were paid hourly rates, accounting for 55.6 percent of wage and salary workers [@bls2025]. Predicting their wages can show how much variation is associated with recorded worker and job characteristics, and whether more flexible methods improve on a linear model. Our sample has a narrower age and data-availability scope than the population in that BLS statistic.
+
+Our question is: **which of six specified learning methods most accurately predicts log hourly wages from the available personal and job characteristics?** Linear regression provides a transparent benchmark, but an additive specification requires the same education-related difference across occupations and imposes linear age and hours profiles. Tree methods can capture thresholds and interactions without specifying them in advance. Regularization offers another approach by shrinking the dummy-variable coefficients.
+
+We evaluate these alternatives on the same observations and predictor information. The main contribution is a reproducible comparison with fixed folds, a held-out test sample, explicit category definitions, and a distinction between prediction and causal interpretation. We also examine how conclusions change when evaluation gives greater weight to observations with larger earnings weights.
+
+# Related literature
+
+The human-capital earnings framework links earnings to schooling and labor-market experience [@mincer1974]. It motivates the inclusion of education and age, although age is an imperfect proxy for actual experience. Our OLS benchmark uses education categories and job controls rather than estimating a structural return to an additional year of schooling.
+
+Mullainathan and Spiess [-@mullainathan2017] explain how machine learning can help economists with prediction problems, and why predictive success should be distinguished from parameter identification. This distinction guides our use of a held-out sample and our interpretation of feature importance. A wage-prediction model cannot, by itself, establish whether changing education, occupation, or hours would change a worker's pay.
+
+The six methods span different ways to control model complexity. Lasso and ridge impose coefficient penalties; the coordinate-descent algorithms implemented in `glmnet` efficiently fit their regularization paths [@glmnet2010]. A single regression tree partitions the predictor space into regions with constant predicted wages. Random forests average randomized trees to reduce prediction variability [@breiman2001]. Gradient boosting builds a sequence of trees that correct errors in the current prediction [@friedman2001]. These methodological sources motivate the comparison but do not establish which method will perform best on this particular CPS sample. That is the empirical question addressed below.
+
+# Data and sample
+
+## Source, sample restrictions, and outcome
+
+The data come from the January–December 2024 Basic Monthly CPS, accessed through IPUMS CPS [@ipumscps]. We start from the supplied cleaned file, not a new reconstruction of the raw extract. It contains 64,613 positive valid wage records for hourly-paid workers ages 16–64. The main analysis retains the 46,217 records with valid reported usual weekly hours at the stated hourly rate; 18,396 records (`r fmt(100*18396/64613,1)` percent) are excluded because the hours field is coded as not in universe. This is a complete-case restriction on a questionnaire-dependent field, so the resulting sample may differ systematically from all hourly-paid workers.
+
+The unit is a person-month. In this supplied main sample, all 46,217 person-group identifiers are distinct. There are 36,973 training records and 9,244 test records. The existing split and five training-fold assignments are retained throughout. Explicit checks verify that the supplied person identifiers do not cross the split or validation folds. Households were not used to construct the split: `r int(res$audit$Value[8])` test-sample households are also represented in training within the same month. Prediction for a completely new household is therefore a stricter target than the evaluation here.
+
+The response is $y_i=\log(w_i)$, where $w_i$ is `hourly_wage`, equal to the public-use `HOURWAGE2` value in dollars per hour. We take logs once and do not divide the already converted dollar measure by 100. This is a continuous-outcome regression problem. The public wage measure is rounded and topcoded for privacy [@ipumswage]. Thus, the task predicts the released wage value rather than unobserved exact pay. We retain all valid positive values, including wages as low as $0.05, and do not winsorize or impose a minimum-wage cutoff in primary estimation.
+
+## Predictors and category definitions
+
+The nine predictor groups are age, sex, race, education, usual weekly hours, occupation, industry, state, and survey month. Age and weekly hours are continuous. All other inputs are unordered categorical variables. Occupation, industry, state, and education codes are identifiers for categories, not numerical distances.
+
+Race is grouped into White; Black; American Indian or Alaska Native; Asian or Pacific Islander; and other or multiracial. Education has six levels: less than high school, high school, some college, associate degree, bachelor's degree, and graduate degree. Occupations use the 22 civilian groups in the Census detailed occupation recode. Industry is an analytical 19-sector aggregation of Census headings, combining finance/insurance with real estate/rental/leasing while retaining management of companies as a separate sector. This is not an official 19-category CPS recode. Exact occupation and industry ranges are provided in the project's mapping CSVs and follow the official classification documentation [@census2024]. State includes the 50 states and the District of Columbia; month has 12 levels.
+
+Treatment coding gives **112 predictor columns** for the linear models, plus an intercept. Tree methods use the same information as nine inputs with native categorical handling. We use the grouped specification proposed in the research proposal. We do not fit the alternative, roughly 850-column detailed-code specification, so our conclusions concern the grouped representation.
+
+The weight `EARNWT` is used for descriptive summaries and supplementary weighted evaluation. Primary model fitting, cross-validation, and test MSE are unweighted, consistently targeting average prediction error across the observed sample. We do not interpret this as a survey-weighted optimization for the national population. IDs, weights, data-split labels, duplicate wage variables, raw wage codes, and wage-derived flags are excluded from the predictors.
+
+## Descriptive statistics
+
+```{r summary-table}
+st <- data.frame(Variable=rownames(res$summary_table),res$summary_table,row.names=NULL)
+tab(st,"Earnings-weighted descriptive statistics for the common main sample (N = 46,217).",digits=2)
+```
+
+The earnings-weighted mean wage is $`r fmt(res$summary_table[1,"Mean"],2)`, above the median of $`r fmt(res$summary_table[1,"Median"],2)`, consistent with a right-skewed wage distribution. Mean weekly hours are `r fmt(res$summary_table[4,"Mean"],1)`, while the median is `r fmt(res$summary_table[4,"Median"],0)`. The earnings-weighted female share is `r fmt(100*res$female_share,1)` percent. Weighted standard deviations here describe dispersion, using $\sqrt{\sum_i w_i(x_i-\bar x_w)^2/\sum_iw_i}$; they are not complex-survey standard errors.
+
+```{r wage-distributions, fig.height=3.1, fig.cap="Earnings-weighted wage distributions. All positive valid wages are retained. Log transformation compresses the upper tail but leaves some very low observations."}
+dist_data <- rbind(data.frame(Value=main$hourly_wage,Weight=main$EARNWT,Scale="Hourly wage (USD)"),data.frame(Value=main$log_wage,Weight=main$EARNWT,Scale="Log hourly wage"))
+ggplot(dist_data,aes(Value,weight=Weight))+geom_histogram(bins=55,fill=ink,color="white",linewidth=.1)+facet_wrap(~Scale,scales="free",nrow=1)+labs(x=NULL,y="Sum of earnings weights")+theme(axis.text.y=element_blank(),axis.ticks.y=element_blank())
+```
+
+We use logs to reduce upper-tail scale differences and evaluate proportional wage variation more naturally. This transformation does not make all observations symmetric: the extremely low wage records remain in a long lower tail. Keeping them makes the primary comparison transparent, while a later restricted-sample diagnostic shows how much their errors matter.
+
+# Empirical methods
+
+## Common evaluation design
+
+All model families use the same fixed training sample, folds, response, and predictor groups. For each candidate tuning parameter, we fit on four folds and predict the fifth. We pool the out-of-fold squared errors over all 36,973 training observations:
+
+$$\operatorname{CV\!\ MSE}(\theta)=\frac{1}{n_{tr}}\sum_{i\in tr}(y_i-\widehat f_{\theta,-k(i)}(x_i))^2.$$
+
+We choose the lowest CV MSE within each family, then select a recommended family by its minimum CV MSE. Each selected specification is refit on the full training set. We write the training-based choice to `results/training_selection.csv` before generating any test predictions. We then compare all six fixed models on the test sample; no test-driven retuning follows.
+
+All category mappings are fixed by documented codes before model fitting. `glmnet` estimates standardization from the observations used in each fold fit; the validation or test outcome never enters scaling or fitting. No numeric imputation is needed in the main sample. The native categorical ordering used by the forest is estimated inside each training fit. Fixed seeds control stochastic fitting.
+
+## Models and tuning
+
+OLS estimates $y_i=\beta_0+x_i'\beta+\epsilon_i$ using the 112-column grouped design. Age and hours enter linearly, and no interaction terms are hand-specified. This is an additive benchmark; a gain from trees can reflect both nonlinear patterns and interactions rather than a universal advantage over all possible linear specifications.
+
+Lasso and ridge minimize
+
+$$\frac{1}{2n}\sum_{i=1}^n(y_i-\beta_0-x_i'\beta)^2+\lambda\left[\alpha\lVert\beta\rVert_1+\frac{1-\alpha}{2}\lVert\beta\rVert_2^2\right],$$
+
+with $\alpha=1$ for lasso and $\alpha=0$ for ridge. The intercept is unpenalized. We evaluate 80 log-spaced values of $\lambda$ between $10^{-5}$ and $10$. The minimum-error choice is used rather than the one-standard-error rule.
+
+For the regression tree, we grow a squared-error tree with minimum leaf size 20, minimum split size 40, and maximum depth 20, then compare pruning parameters $cp\in\{0,0.0001,0.0003,0.001,0.003,0.01,0.03\}$ on the same five folds. Built-in `rpart` cross-validation is disabled to avoid substituting different folds.
+
+The random forest contains 400 trees. Its grid crosses the number of candidate input groups per split, $mtry\in\{3,5,9\}$, with minimum node sizes of 10 and 40. It uses bootstrap sampling and `ranger`'s ordered handling of unordered factors, with category ordering learned from the fitting sample [@ranger2017].
+
+Boosting uses Gaussian squared-error loss, shrinkage 0.05, a 0.5 subsampling fraction, and minimum node size 20. We cross interaction depths $\{1,2,3,5\}$ with tree counts $\{100,300,600,1000,1500\}$. Each fold fit grows the longest path for its depth, then evaluates the specified checkpoints. These are finite grids rather than exhaustive searches, and the preferred settings are reported below.
+
+```{r selected-parameters}
+ps <- res$parameters
+parameter_table <- data.frame(Model=model_names,Selected_setting=c("No tuning",sprintf("lambda = %.6f",ps$Lasso$lambda),sprintf("lambda = %.6f",ps$Ridge$lambda),paste("cp =",ps[["Regression tree"]]$cp),sprintf("mtry = %d; node size = %d",ps[["Random forest"]]$mtry,ps[["Random forest"]]$min_node_size),sprintf("depth = %d; trees = %d",ps$Boosting$depth,ps$Boosting$n_trees)))
+names(parameter_table) <- c("Model","Selected specification")
+tab(parameter_table,"Parameters selected exclusively by five-fold training CV.")
+```
+
+## Test metrics and interpretation
+
+The primary metric is test MSE, $n_{te}^{-1}\sum_i(y_i-\hat y_i)^2$. We also report MAE and $R^2=1-\sum_i(y_i-\hat y_i)^2/\sum_i(y_i-\bar y_{te})^2$. All of these use the **log-wage scale**. Supplementary weighted MSE is $\sum_iw_i(y_i-\hat y_i)^2/\sum_iw_i$ with `EARNWT`; the fitted models remain the unweighted fits.
+
+We use five repetitions of marginal permutation per original predictor group for the CV-selected model. A larger increase in test MSE after shuffling means the fitted model relies more on that variable. Correlated predictors can substitute for one another, and shuffling may create uncommon combinations. Importance therefore measures model reliance, not a causal effect or a unique allocation of explained variation. These diagnostics do not change the fitted models or tuning decisions.
+
+# Results
+
+## Predictive comparison
+
+```{r model-comparison}
+mt <- cmp[,c("Model","CV_MSE","Test_MSE","Test_MAE","Test_R2","Improvement_vs_OLS_pct")]
+names(mt) <- c("Model","CV MSE","Test MSE","Test MAE","Test R2","Gain vs OLS (%)")
+tab(mt,"Out-of-sample model comparison. Lower MSE/MAE and higher R2 are better.",digits=c(NA,4,4,4,3,1))
+```
+
+`r res$cv_winner` is the recommended model based on training CV, with CV MSE `r fmt(best$CV_MSE)`. Its test MSE is `r fmt(best$Test_MSE)`, RMSE is `r fmt(best$Test_RMSE)`, and MAE is `r fmt(best$Test_MAE)`. Compared with OLS, its test MSE is `r fmt(best$Improvement_vs_OLS_pct,1)` percent lower. Its test $R^2$ of `r fmt(best$Test_R2,3)` means that it explains approximately `r fmt(100*best$Test_R2,1)` percent of held-out log-wage variation relative to a constant equal to the test mean. A separate feasible constant predictor, estimated from the training mean, has test MSE `r fmt(res$baseline["MSE"])`.
+
+The smallest realized test MSE belongs to `r test_best$Model` (`r fmt(test_best$Test_MSE)`). `r if(test_best$Model==res$cv_winner) "The training-based recommendation and the test ranking agree." else "The test ranking differs from the training-based recommendation. We retain the CV-based recommendation and report this discrepancy rather than tuning again on the test sample."` Lasso retains `r res$lasso_nonzero` of the 112 predictor coefficients. `r if(abs(cmp$Test_MSE[cmp$Model=="Lasso"]/cmp$Test_MSE[1]-1)<.02 && abs(cmp$Test_MSE[cmp$Model=="Ridge"]/cmp$Test_MSE[1]-1)<.02) "Lasso and ridge remain close to OLS, suggesting that coefficient shrinkage alone contributes less than allowing a more flexible response surface in this grouped specification." else "The differences among OLS, lasso, and ridge show how much coefficient shrinkage changes prediction within the same additive feature representation."`
+
+```{r error-comparison, fig.height=3.15, fig.cap="Training, cross-validation, and test MSE for the fixed model specifications. Training error alone is not a selection criterion."}
+er <- rbind(data.frame(Model=cmp$Model,Evaluation="Training",MSE=cmp$Train_MSE),data.frame(Model=cmp$Model,Evaluation="Cross-validation",MSE=cmp$CV_MSE),data.frame(Model=cmp$Model,Evaluation="Test",MSE=cmp$Test_MSE))
+er$Model <- factor(er$Model,levels=model_names)
+ggplot(er,aes(Model,MSE,color=Evaluation,group=Evaluation))+geom_line(linewidth=.5)+geom_point(size=2)+scale_color_manual(values=c("Cross-validation"=ink,"Test"=accent,"Training"="#7d8a91"))+labs(x=NULL,y="MSE (squared log-wage units)")+theme(axis.text.x=element_text(angle=20,hjust=1))
+```
+
+The training-to-validation gap helps assess overfitting: a lower training error is useful only when it carries over to observations excluded from fitting. Random forests and boosting are close: their selected CV MSEs differ by only `r fmt(abs(best$CV_MSE-cmp$CV_MSE[cmp$Model=="Boosting"]),5)`, and their test order reverses. The evidence is stronger for an improvement from these ensembles over the additive OLS benchmark than for a stable ranking between the two ensembles. The forest chooses the largest tested minimum node size, and boosting chooses the largest tested depth, so a wider grid could change the comparison. The results do not establish that the selected family will outperform all alternatives on future CPS years.
+
+For the selected model relative to OLS, the paired mean test loss difference is `r fmt(res$difference_ci["Difference"])` squared log units. A 1,000-replicate bootstrap that resamples test household-month clusters gives a 95 percent interval of [`r fmt(res$difference_ci["Lower"])`, `r fmt(res$difference_ci["Upper"])`]. Negative values favor the selected model. `r if(res$difference_ci["Upper"]<0) "The interval lies below zero, supporting a predictive improvement over this OLS benchmark conditional on the fitted models and fixed split." else "The interval does not rule out no improvement over OLS under this conditional diagnostic."` This calculation does not account for refitting uncertainty, dependence with training households, or the full CPS sample design; it is not a design-based national confidence interval.
+
+## Earnings-weighted evaluation
+
+```{r weighted-evaluation}
+wt <- cmp[,c("Model","Test_MSE","Weighted_test_MSE")]
+names(wt) <- c("Model","Unweighted test MSE","EARNWT-weighted test MSE")
+tab(wt,"Sensitivity to weighting the test loss. The fitted models are unchanged.")
+```
+
+The smallest earnings-weighted test MSE is `r fmt(weighted_best$Weighted_test_MSE)` for `r weighted_best$Model`. `r if(weighted_best$Model==test_best$Model) "The top model in the realized test ranking is unchanged by this weighting check." else "Weighting changes the top model in the realized test ranking, showing that average sample-level and earnings-weighted performance are different targets."` This is a check on evaluation weights, not a comparison of weighted versus unweighted training. A model optimized for population-weighted loss would require weighted fitting and weighted CV as a separate exercise.
+
+## Predictor importance and remaining errors
+
+```{r permutation-importance, fig.height=3.6, fig.cap="Grouped permutation importance for the CV-selected model. Points show the mean increase in test MSE across five shuffles; bars show plus/minus one permutation SD, not statistical confidence intervals."}
+ggplot(imp,aes(Increase_MSE,reorder(Label,Increase_MSE)))+geom_segment(aes(x=0,xend=Increase_MSE,yend=reorder(Label,Increase_MSE)),color="#c8d8df")+geom_errorbar(aes(xmin=Increase_MSE-Permutation_SD,xmax=Increase_MSE+Permutation_SD),width=.15,orientation="y",color=ink)+geom_point(size=2.3,color=ink)+labs(x="Increase in MSE after shuffling",y=NULL)
+```
+
+The largest importance values are for `r tolower(paste(imp$Label[1:3],collapse=", "))`. Their mean MSE increases are `r paste(fmt(imp$Increase_MSE[1:3]),collapse=", ")`, respectively. These features contain useful information conditional on the fitted model and the other available characteristics. Smaller importance does not show that a characteristic is economically unimportant; its predictive information may overlap with occupation, industry, or other inputs.
+
+```{r prediction-diagnostics, fig.height=3.5, fig.cap="Held-out prediction diagnostics for the CV-selected model. The left panel compares actual and fitted log wages; the right shows actual-minus-predicted errors by fitted value. All test records are plotted."}
+pr <- res$predictions[,res$cv_winner]
+di <- rbind(data.frame(X=test$log_wage,Y=pr,Panel="Actual versus predicted"),data.frame(X=pr,Y=test$log_wage-pr,Panel="Residual versus predicted"))
+ggplot(di,aes(X,Y))+geom_point(alpha=.10,size=.45,color=ink)+facet_wrap(~Panel,scales="free",nrow=1)+geom_abline(data=data.frame(Panel="Actual versus predicted"),aes(slope=1,intercept=0),inherit.aes=FALSE,linetype=2,color=accent)+geom_hline(data=data.frame(Panel="Residual versus predicted"),aes(yintercept=0),linetype=2,color=accent)+labs(x="Actual log wage (left); predicted log wage (right)",y="Predicted log wage (left); residual (right)")
+```
+
+The selected model leaves substantial unexplained wage variation. The extreme low-wage observations are especially challenging because their log outcomes lie far below the main mass of the data. Prediction shrinkage toward the center can also miss unusually high or low wages. These patterns are consistent with limited observed characteristics, measurement constraints, and residual differences across workers and jobs. We do not infer the sign or size of any causal wage effect from these errors.
+
+```{r sensitivity-table}
+se <- data.frame(Test_subset=rownames(res$sensitivity),res$sensitivity,row.names=NULL)
+names(se) <- c("Test subset","N","OLS MSE","Selected-model MSE")
+tab(se,"Diagnostic restrictions on the fixed test predictions; no model is refit.",digits=c(NA,0,4,4))
+```
+
+The restricted evaluations describe where prediction errors occur. Removing records with observed wages below $1 or derived topcode flags changes the evaluated population; it does not improve the original all-record test result. Topcode flags are value-based derived indicators, and some early-2024 cases have uncertain rotation-group status. We therefore do not interpret the last row as identifying every truly uncensored worker.
+
+```{r subgroup-table}
+sg <- res$subgroup
+names(sg) <- c("Group","N","OLS MSE","Selected-model MSE")
+tab(sg,"Descriptive test MSE by sex and education. Groups differ in sample size and wage composition.",digits=c(NA,0,4,4))
+```
+
+Subgroup errors help identify uneven predictive accuracy, but neither equal nor unequal MSE is a complete fairness assessment. Sex and race are included as observed covariates for this research comparison; their predictive use does not justify wage-setting decisions or establish discrimination effects.
+
+# Limitations and conclusion
+
+Several limits define the scope of the findings. First, the complete-case sample excludes 28.5 percent of otherwise valid wage records because the requested hours variable is not in universe. Results cannot be assumed to extend to those excluded workers, salary-paid workers, self-employed workers, or people outside ages 16–64. Second, public-use wages are rounded and topcoded; changing early-2024 rotation-group topcodes and monthly upper limits can affect apparent wage patterns. Survey month is included as a control, but it does not recover latent exact wages. The file also does not provide all allocation flags needed to separate originally reported from imputed responses.
+
+Third, the supplied split prevents person-ID overlap but allows members of the same household to appear on both sides. The random within-2024 split measures prediction for similar survey observations, not forecasting a later year or generalization to entirely new households. Fourth, the grids are finite and use grouped codes. Detailed occupation and industry categories, richer linear terms, alternative losses, weighted fitting, and stronger household-level splits may change the ranking. We do not claim that every family was optimized globally.
+
+Finally, predictive importance is not causal identification. Education, occupation, and industry reflect selection and unmeasured worker or employer characteristics. The purpose is to compare held-out prediction, not to estimate policy effects or explain the whole wage distribution.
+
+Within these limits, `r res$cv_winner` is the training-CV-selected model. Its test MSE of `r fmt(best$Test_MSE)` is `r fmt(best$Improvement_vs_OLS_pct,1)` percent below the additive OLS benchmark, and it achieves test $R^2$ of `r fmt(best$Test_R2,3)`. The test comparison therefore `r if(best$Improvement_vs_OLS_pct>0) "supports the practical value of the selected method for predicting released log hourly wages in this sample" else "does not show a held-out improvement over the additive OLS benchmark"`. The remaining errors and sample restrictions are important parts of that conclusion.
+
+# Reproducibility appendix
+
+The submitted project includes this R Markdown paper, the complete analysis script, explicit code mappings, aggregate CV results, and the supplied input data in the local hand-in folder. The public GitHub repository contains code and aggregate outputs; person-level data and individual predictions are excluded. The data-file MD5 checksum is `r res$data_md5`. All reported numbers are calculated from executed code. Result caches are reused only when analysis code, input checksums, and package versions match; deleting caches or using `--force` reruns the fitting procedure.
+
+The executable entry point is:
+
+```{r entry-point, eval=FALSE, echo=TRUE}
+source("R/analysis.R")
+res <- run_analysis()
+res$comparison
+```
+
+The following excerpts show the essential sample, predictor, and regularization choices; the complete implementations for every family are in `R/analysis.R`.
+
+```{r code-excerpts, eval=FALSE, echo=TRUE}
+d <- raw[raw$in_main_sample, ]
+d$log_wage <- log(d$hourly_wage)
+tr <- d[d$split == "train", ]
+te <- d[d$split == "test", ]
+predictors <- c("age", "sex", "race", "education", "weekly_hours",
+                "occupation", "industry", "state", "month")
+# For each supplied fold k and each pre-specified lambda:
+lambda_grid <- 10^seq(1, -5, length.out = 80)
+a <- tr$cv_fold != k
+fit <- glmnet::glmnet(design(tr[a, ]), tr$log_wage[a],
+                      alpha = 1, lambda = lambda_grid,
+                      standardize = TRUE)
+fold_predictions <- predict(fit, newx = design(tr[!a, ]),
+                            s = lambda_grid)
+```
+
+`data.table` reads the input, `glmnet` fits the penalized models, `rpart` grows/prunes the regression tree, `ranger` fits random forests, and `gbm` fits gradient boosting. `ggplot2` creates figures and `knitr`/`rmarkdown` render the paper. The companion `results/sessionInfo.txt` records the full R session. Rerunning is supported by `setup.R` and `render.R`.
+
+```{r package-versions}
+model_packages <- c("glmnet","rpart","ranger","gbm")
+pv <- data.frame(Package=c("R",model_packages),Version=c(R.version$version.string,vapply(model_packages,function(p)as.character(packageVersion(p)),character(1))))
+tab(pv,"R and modeling package versions; all other versions are in sessionInfo.txt.")
+```
+
+# References {-}
+
+::: {#refs}
+:::

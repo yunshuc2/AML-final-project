@@ -1,0 +1,9 @@
+"Check","Value"
+"Input rows",64613
+"Main sample",46217
+"Excluded: weekly hours NIU",18396
+"Training rows",36973
+"Test rows",9244
+"Predictor columns: linear models",112
+"Unique main-sample person groups",46217
+"Test households also represented in training",3452

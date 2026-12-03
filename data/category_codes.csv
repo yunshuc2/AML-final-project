@@ -1,0 +1,1054 @@
+variable,code,label,source
+MONTH,01,January,cps_00001.xml
+MONTH,02,February,cps_00001.xml
+MONTH,03,March,cps_00001.xml
+MONTH,04,April,cps_00001.xml
+MONTH,05,May,cps_00001.xml
+MONTH,06,June,cps_00001.xml
+MONTH,07,July,cps_00001.xml
+MONTH,08,August,cps_00001.xml
+MONTH,09,September,cps_00001.xml
+MONTH,10,October,cps_00001.xml
+MONTH,11,November,cps_00001.xml
+MONTH,12,December,cps_00001.xml
+ASECFLAG,1,ASEC,cps_00001.xml
+ASECFLAG,2,March Basic,cps_00001.xml
+STATEFIP,01,Alabama,cps_00001.xml
+STATEFIP,02,Alaska,cps_00001.xml
+STATEFIP,04,Arizona,cps_00001.xml
+STATEFIP,05,Arkansas,cps_00001.xml
+STATEFIP,06,California,cps_00001.xml
+STATEFIP,08,Colorado,cps_00001.xml
+STATEFIP,09,Connecticut,cps_00001.xml
+STATEFIP,10,Delaware,cps_00001.xml
+STATEFIP,11,District of Columbia,cps_00001.xml
+STATEFIP,12,Florida,cps_00001.xml
+STATEFIP,13,Georgia,cps_00001.xml
+STATEFIP,15,Hawaii,cps_00001.xml
+STATEFIP,16,Idaho,cps_00001.xml
+STATEFIP,17,Illinois,cps_00001.xml
+STATEFIP,18,Indiana,cps_00001.xml
+STATEFIP,19,Iowa,cps_00001.xml
+STATEFIP,20,Kansas,cps_00001.xml
+STATEFIP,21,Kentucky,cps_00001.xml
+STATEFIP,22,Louisiana,cps_00001.xml
+STATEFIP,23,Maine,cps_00001.xml
+STATEFIP,24,Maryland,cps_00001.xml
+STATEFIP,25,Massachusetts,cps_00001.xml
+STATEFIP,26,Michigan,cps_00001.xml
+STATEFIP,27,Minnesota,cps_00001.xml
+STATEFIP,28,Mississippi,cps_00001.xml
+STATEFIP,29,Missouri,cps_00001.xml
+STATEFIP,30,Montana,cps_00001.xml
+STATEFIP,31,Nebraska,cps_00001.xml
+STATEFIP,32,Nevada,cps_00001.xml
+STATEFIP,33,New Hampshire,cps_00001.xml
+STATEFIP,34,New Jersey,cps_00001.xml
+STATEFIP,35,New Mexico,cps_00001.xml
+STATEFIP,36,New York,cps_00001.xml
+STATEFIP,37,North Carolina,cps_00001.xml
+STATEFIP,38,North Dakota,cps_00001.xml
+STATEFIP,39,Ohio,cps_00001.xml
+STATEFIP,40,Oklahoma,cps_00001.xml
+STATEFIP,41,Oregon,cps_00001.xml
+STATEFIP,42,Pennsylvania,cps_00001.xml
+STATEFIP,44,Rhode Island,cps_00001.xml
+STATEFIP,45,South Carolina,cps_00001.xml
+STATEFIP,46,South Dakota,cps_00001.xml
+STATEFIP,47,Tennessee,cps_00001.xml
+STATEFIP,48,Texas,cps_00001.xml
+STATEFIP,49,Utah,cps_00001.xml
+STATEFIP,50,Vermont,cps_00001.xml
+STATEFIP,51,Virginia,cps_00001.xml
+STATEFIP,53,Washington,cps_00001.xml
+STATEFIP,54,West Virginia,cps_00001.xml
+STATEFIP,55,Wisconsin,cps_00001.xml
+STATEFIP,56,Wyoming,cps_00001.xml
+STATEFIP,61,Maine-New Hampshire-Vermont,cps_00001.xml
+STATEFIP,65,Montana-Idaho-Wyoming,cps_00001.xml
+STATEFIP,68,Alaska-Hawaii,cps_00001.xml
+STATEFIP,69,Nebraska-North Dakota-South Dakota,cps_00001.xml
+STATEFIP,70,Maine-Massachusetts-New Hampshire-Rhode Island-Vermont,cps_00001.xml
+STATEFIP,71,Michigan-Wisconsin,cps_00001.xml
+STATEFIP,72,Minnesota-Iowa,cps_00001.xml
+STATEFIP,73,Nebraska-North Dakota-South Dakota-Kansas,cps_00001.xml
+STATEFIP,74,Delaware-Virginia,cps_00001.xml
+STATEFIP,75,North Carolina-South Carolina,cps_00001.xml
+STATEFIP,76,Alabama-Mississippi,cps_00001.xml
+STATEFIP,77,Arkansas-Oklahoma,cps_00001.xml
+STATEFIP,78,Arizona-New Mexico-Colorado,cps_00001.xml
+STATEFIP,79,Idaho-Wyoming-Utah-Montana-Nevada,cps_00001.xml
+STATEFIP,80,Alaska-Washington-Hawaii,cps_00001.xml
+STATEFIP,81,New Hampshire-Maine-Vermont-Rhode Island,cps_00001.xml
+STATEFIP,83,South Carolina-Georgia,cps_00001.xml
+STATEFIP,84,Kentucky-Tennessee,cps_00001.xml
+STATEFIP,85,Arkansas-Louisiana-Oklahoma,cps_00001.xml
+STATEFIP,87,Iowa-N Dakota-S Dakota-Nebraska-Kansas-Minnesota-Missouri,cps_00001.xml
+STATEFIP,88,Washington-Oregon-Alaska-Hawaii,cps_00001.xml
+STATEFIP,89,Montana-Wyoming-Colorado-New Mexico-Utah-Nevada-Arizona,cps_00001.xml
+STATEFIP,90,Delaware-Maryland-Virginia-West Virginia,cps_00001.xml
+STATEFIP,99,State not identified,cps_00001.xml
+AGE,00,Under 1 year,cps_00001.xml
+AGE,01,1,cps_00001.xml
+AGE,02,2,cps_00001.xml
+AGE,03,3,cps_00001.xml
+AGE,04,4,cps_00001.xml
+AGE,05,5,cps_00001.xml
+AGE,06,6,cps_00001.xml
+AGE,07,7,cps_00001.xml
+AGE,08,8,cps_00001.xml
+AGE,09,9,cps_00001.xml
+AGE,10,10,cps_00001.xml
+AGE,11,11,cps_00001.xml
+AGE,12,12,cps_00001.xml
+AGE,13,13,cps_00001.xml
+AGE,14,14,cps_00001.xml
+AGE,15,15,cps_00001.xml
+AGE,16,16,cps_00001.xml
+AGE,17,17,cps_00001.xml
+AGE,18,18,cps_00001.xml
+AGE,19,19,cps_00001.xml
+AGE,20,20,cps_00001.xml
+AGE,21,21,cps_00001.xml
+AGE,22,22,cps_00001.xml
+AGE,23,23,cps_00001.xml
+AGE,24,24,cps_00001.xml
+AGE,25,25,cps_00001.xml
+AGE,26,26,cps_00001.xml
+AGE,27,27,cps_00001.xml
+AGE,28,28,cps_00001.xml
+AGE,29,29,cps_00001.xml
+AGE,30,30,cps_00001.xml
+AGE,31,31,cps_00001.xml
+AGE,32,32,cps_00001.xml
+AGE,33,33,cps_00001.xml
+AGE,34,34,cps_00001.xml
+AGE,35,35,cps_00001.xml
+AGE,36,36,cps_00001.xml
+AGE,37,37,cps_00001.xml
+AGE,38,38,cps_00001.xml
+AGE,39,39,cps_00001.xml
+AGE,40,40,cps_00001.xml
+AGE,41,41,cps_00001.xml
+AGE,42,42,cps_00001.xml
+AGE,43,43,cps_00001.xml
+AGE,44,44,cps_00001.xml
+AGE,45,45,cps_00001.xml
+AGE,46,46,cps_00001.xml
+AGE,47,47,cps_00001.xml
+AGE,48,48,cps_00001.xml
+AGE,49,49,cps_00001.xml
+AGE,50,50,cps_00001.xml
+AGE,51,51,cps_00001.xml
+AGE,52,52,cps_00001.xml
+AGE,53,53,cps_00001.xml
+AGE,54,54,cps_00001.xml
+AGE,55,55,cps_00001.xml
+AGE,56,56,cps_00001.xml
+AGE,57,57,cps_00001.xml
+AGE,58,58,cps_00001.xml
+AGE,59,59,cps_00001.xml
+AGE,60,60,cps_00001.xml
+AGE,61,61,cps_00001.xml
+AGE,62,62,cps_00001.xml
+AGE,63,63,cps_00001.xml
+AGE,64,64,cps_00001.xml
+AGE,65,65,cps_00001.xml
+AGE,66,66,cps_00001.xml
+AGE,67,67,cps_00001.xml
+AGE,68,68,cps_00001.xml
+AGE,69,69,cps_00001.xml
+AGE,70,70,cps_00001.xml
+AGE,71,71,cps_00001.xml
+AGE,72,72,cps_00001.xml
+AGE,73,73,cps_00001.xml
+AGE,74,74,cps_00001.xml
+AGE,75,75,cps_00001.xml
+AGE,76,76,cps_00001.xml
+AGE,77,77,cps_00001.xml
+AGE,78,78,cps_00001.xml
+AGE,79,79,cps_00001.xml
+AGE,80,80,cps_00001.xml
+AGE,81,81,cps_00001.xml
+AGE,82,82,cps_00001.xml
+AGE,83,83,cps_00001.xml
+AGE,84,84,cps_00001.xml
+AGE,85,85,cps_00001.xml
+AGE,86,86,cps_00001.xml
+AGE,87,87,cps_00001.xml
+AGE,88,88,cps_00001.xml
+AGE,89,89,cps_00001.xml
+AGE,90,"90 (90+, 1988-2002)",cps_00001.xml
+AGE,91,91,cps_00001.xml
+AGE,92,92,cps_00001.xml
+AGE,93,93,cps_00001.xml
+AGE,94,94,cps_00001.xml
+AGE,95,95,cps_00001.xml
+AGE,96,96,cps_00001.xml
+AGE,97,97,cps_00001.xml
+AGE,98,98,cps_00001.xml
+AGE,99,99+,cps_00001.xml
+SEX,1,Male,cps_00001.xml
+SEX,2,Female,cps_00001.xml
+SEX,9,NIU,cps_00001.xml
+RACE,100,White,cps_00001.xml
+RACE,200,Black,cps_00001.xml
+RACE,300,American Indian/Aleut/Eskimo,cps_00001.xml
+RACE,650,Asian or Pacific Islander,cps_00001.xml
+RACE,651,Asian only,cps_00001.xml
+RACE,652,Hawaiian/Pacific Islander only,cps_00001.xml
+RACE,700,"Other (single) race, n.e.c.",cps_00001.xml
+RACE,801,White-Black,cps_00001.xml
+RACE,802,White-American Indian,cps_00001.xml
+RACE,803,White-Asian,cps_00001.xml
+RACE,804,White-Hawaiian/Pacific Islander,cps_00001.xml
+RACE,805,Black-American Indian,cps_00001.xml
+RACE,806,Black-Asian,cps_00001.xml
+RACE,807,Black-Hawaiian/Pacific Islander,cps_00001.xml
+RACE,808,American Indian-Asian,cps_00001.xml
+RACE,809,Asian-Hawaiian/Pacific Islander,cps_00001.xml
+RACE,810,White-Black-American Indian,cps_00001.xml
+RACE,811,White-Black-Asian,cps_00001.xml
+RACE,812,White-American Indian-Asian,cps_00001.xml
+RACE,813,White-Asian-Hawaiian/Pacific Islander,cps_00001.xml
+RACE,814,White-Black-American Indian-Asian,cps_00001.xml
+RACE,815,American Indian-Hawaiian/Pacific Islander,cps_00001.xml
+RACE,816,White-Black--Hawaiian/Pacific Islander,cps_00001.xml
+RACE,817,White-American Indian-Hawaiian/Pacific Islander,cps_00001.xml
+RACE,818,Black-American Indian-Asian,cps_00001.xml
+RACE,819,White-American Indian-Asian-Hawaiian/Pacific Islander,cps_00001.xml
+RACE,820,"Two or three races, unspecified",cps_00001.xml
+RACE,830,"Four or five races, unspecified",cps_00001.xml
+RACE,999,Blank,cps_00001.xml
+EDUC,000,NIU or no schooling,cps_00001.xml
+EDUC,001,NIU or blank,cps_00001.xml
+EDUC,002,None or preschool,cps_00001.xml
+EDUC,010,"Grades 1, 2, 3, or 4",cps_00001.xml
+EDUC,011,Grade 1,cps_00001.xml
+EDUC,012,Grade 2,cps_00001.xml
+EDUC,013,Grade 3,cps_00001.xml
+EDUC,014,Grade 4,cps_00001.xml
+EDUC,020,Grades 5 or 6,cps_00001.xml
+EDUC,021,Grade 5,cps_00001.xml
+EDUC,022,Grade 6,cps_00001.xml
+EDUC,030,Grades 7 or 8,cps_00001.xml
+EDUC,031,Grade 7,cps_00001.xml
+EDUC,032,Grade 8,cps_00001.xml
+EDUC,040,Grade 9,cps_00001.xml
+EDUC,050,Grade 10,cps_00001.xml
+EDUC,060,Grade 11,cps_00001.xml
+EDUC,070,Grade 12,cps_00001.xml
+EDUC,071,"12th grade, no diploma",cps_00001.xml
+EDUC,072,"12th grade, diploma unclear",cps_00001.xml
+EDUC,073,High school diploma or equivalent,cps_00001.xml
+EDUC,080,1 year of college,cps_00001.xml
+EDUC,081,Some college but no degree,cps_00001.xml
+EDUC,090,2 years of college,cps_00001.xml
+EDUC,091,"Associate's degree, occupational/vocational program",cps_00001.xml
+EDUC,092,"Associate's degree, academic program",cps_00001.xml
+EDUC,100,3 years of college,cps_00001.xml
+EDUC,110,4 years of college,cps_00001.xml
+EDUC,111,Bachelor's degree,cps_00001.xml
+EDUC,120,5+ years of college,cps_00001.xml
+EDUC,121,5 years of college,cps_00001.xml
+EDUC,122,6+ years of college,cps_00001.xml
+EDUC,123,Master's degree,cps_00001.xml
+EDUC,124,Professional school degree,cps_00001.xml
+EDUC,125,Doctorate degree,cps_00001.xml
+EDUC,999,Missing/Unknown,cps_00001.xml
+PAIDHOUR,0,NIU,cps_00001.xml
+PAIDHOUR,1,No,cps_00001.xml
+PAIDHOUR,2,Yes,cps_00001.xml
+PAIDHOUR,6,Refused,cps_00001.xml
+PAIDHOUR,7,Don't Know,cps_00001.xml
+OCC,0000,Not in universe,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0010,Chief executives,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0020,General and operations managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0040,Advertising and promotions managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0051,Marketing managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0052,Sales managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0060,Public relations and fundraising managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0101,Administrative services managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0102,Facilities managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0110,Computer and information systems managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0120,Financial managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0135,Compensation and benefits managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0136,Human resources managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0137,Training and development managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0140,Industrial production managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0150,Purchasing managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0160,"Transportation, storage, and distribution managers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0205,"Farmers, ranchers, and other agricultural managers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0220,Construction managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0230,Education and childcare administrators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0300,Architectural and engineering managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0310,Food service managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0335,Entertainment and recreation managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0340,Lodging managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0350,Medical and health services managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0360,Natural sciences managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0410,"Property, real estate, and community association managers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0420,Social and community service managers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0425,Emergency management directors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0440,"Managers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0500,"Agents and business managers of artists, performers, and athletes",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0510,"Buyers and purchasing agents, farm products",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0520,"Wholesale and retail buyers, except farm products",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0530,"Purchasing agents, except wholesale, retail, and farm products",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0540,"Claims adjusters, appraisers, examiners, and investigators",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0565,Compliance officers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0600,Cost estimators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0630,Human resources workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0640,"Compensation, benefits, and job analysis specialists",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0650,Training and development specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0700,Logisticians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0705,Project management specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0710,Management analysts,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0725,"Meeting, convention, and event planners",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0726,Fundraisers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0735,Market research analysts and marketing specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0750,"Business operations specialists, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0800,Accountants and auditors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0810,Property appraisers and assessors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0820,Budget analysts,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0830,Credit analysts,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0845,Financial and investment analysts,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0850,Personal financial advisors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0860,Insurance underwriters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0900,Financial examiners,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0910,Credit counselors and loan officers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0930,"Tax examiners and collectors, and revenue agents",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0940,Tax preparers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,0960,Other financial specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1005,Computer and information research scientists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1006,Computer systems analysts,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1007,Information security analysts,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1010,Computer programmers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1021,Software developers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1022,Software quality assurance analysts and testers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1031,Web developers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1032,Web and digital interface designers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1050,Computer support specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1065,Database administrators and architects,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1105,Network and computer systems administrators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1106,Computer network architects,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1108,"Computer occupations, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1200,Actuaries,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1220,Operations research analysts,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1240,Other mathematical science occupations,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1305,"Architects, except landscape and naval",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1306,Landscape architects,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1310,"Surveyors, cartographers, and photogrammetrists",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1320,Aerospace engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1340,Bioengineers and biomedical engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1350,Chemical engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1360,Civil engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1400,Computer hardware engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1410,Electrical and electronics engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1420,Environmental engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1430,"Industrial engineers, including health and safety",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1440,Marine engineers and naval architects,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1450,Materials engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1460,Mechanical engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1520,Petroleum engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1530,"Engineers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1541,Architectural and civil drafters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1545,Other drafters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1551,Electrical and electronic engineering technologists and technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1555,"Other engineering technologists and technicians, except drafters",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1560,Surveying and mapping technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1600,Agricultural and food scientists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1610,Biological scientists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1640,Conservation scientists and foresters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1650,Medical scientists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1700,Astronomers and physicists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1710,Atmospheric and space scientists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1720,Chemists and materials scientists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1745,"Environmental scientists and specialists, including health",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1750,"Geoscientists and hydrologists, except geographers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1760,"Physical scientists, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1800,Economists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1821,Clinical and counseling psychologists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1822,School psychologists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1825,Other psychologists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1840,Urban and regional planners,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1860,Miscellaneous social scientists and related workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1900,Agricultural and food science technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1910,Biological technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1920,Chemical technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1935,Environmental science and geoscience technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1970,"Other life, physical, and social science technicians",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,1980,Occupational health and safety specialists and technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2001,Substance abuse and behavioral disorder counselors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2002,"Educational, guidance, and career counselors and advisors",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2003,Marriage and family therapists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2004,Mental health counselors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2005,Rehabilitation counselors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2006,"Counselors, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2011,"Child, family, and school social workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2012,Healthcare social workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2013,Mental health and substance abuse social workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2014,"Social workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2015,Probation officers and correctional treatment specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2016,Social and human service assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2025,Other community and social service specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2040,Clergy,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2050,"Directors, religious activities and education",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2060,"Religious workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2100,Lawyers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2105,Judicial law clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2145,Paralegals and legal assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2170,"Title examiners, abstractors, and searchers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2180,"Legal support workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2205,Postsecondary teachers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2300,Preschool and kindergarten teachers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2310,Elementary and middle school teachers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2320,Secondary school teachers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2330,Special education teachers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2350,Tutors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2360,Other teachers and instructors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2400,"Archivists, curators, and museum technicians",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2435,Librarians and media collections specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2440,Library technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2545,Teaching assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2555,Other educational instruction and library workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2600,Artists and related workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2631,Commercial and industrial designers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2632,Fashion designers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2633,Floral designers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2634,Graphic designers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2635,Interior designers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2636,Merchandise displayers and window trimmers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2640,Other designers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2700,Actors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2710,Producers and directors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2721,Athletes and sports competitors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2722,Coaches and scouts,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2723,"Umpires, referees, and other sports officials",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2740,Dancers and choreographers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2751,Music directors and composers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2752,Musicians and singers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2755,"Disc jockeys, except radio",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2770,"Entertainers and performers, sports and related workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2805,Broadcast announcers and radio disc jockeys,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2810,"News analysts, reporters, and journalists",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2825,Public relations specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2830,Editors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2840,Technical writers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2850,Writers and authors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2861,Interpreters and translators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2862,Court reporters and simultaneous captioners,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2865,"Media and communication workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2905,"Broadcast, sound, and lighting technicians",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2910,Photographers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,2920,"Television, video, and film camera operators and editors",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3000,Chiropractors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3010,Dentists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3030,Dietitians and nutritionists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3040,Optometrists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3050,Pharmacists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3090,Other physicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3100,Surgeons,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3110,Physician assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3120,Podiatrists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3140,Audiologists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3150,Occupational therapists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3160,Physical therapists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3200,Radiation therapists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3210,Recreational therapists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3220,Respiratory therapists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3230,Speech-language pathologists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3245,"Therapists, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3250,Veterinarians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3255,Registered nurses,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3256,Nurse anesthetists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3258,Nurse practitioners,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3261,Acupuncturists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3270,"Healthcare diagnosing or treating practitioners, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3300,Clinical laboratory technologists and technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3310,Dental hygienists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3321,Cardiovascular technologists and technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3322,Diagnostic medical sonographers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3323,Radiologic technologists and technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3324,Magnetic resonance imaging technologists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3330,Nuclear medicine technologists and medical dosimetrists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3401,Emergency medical technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3402,Paramedics,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3421,Pharmacy technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3422,Psychiatric technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3423,Surgical technologists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3424,Veterinary technologists and technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3430,Dietetic technicians and ophthalmic medical technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3500,Licensed practical and licensed vocational nurses,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3515,Medical records specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3520,"Opticians, dispensing",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3545,Miscellaneous health technologists and technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3550,Other healthcare practitioners and technical occupations,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3601,Home health aides,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3602,Personal care aides,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3603,Nursing assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3605,Orderlies and psychiatric aides,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3610,Occupational therapy assistants and aides,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3620,Physical therapist assistants and aides,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3630,Massage therapists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3640,Dental assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3645,Medical assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3646,Medical transcriptionists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3647,Pharmacy aides,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3648,Veterinary assistants and laboratory animal caretakers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3649,Phlebotomists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3655,Other healthcare support workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3700,First-line supervisors of correctional officers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3710,First-line supervisors of police and detectives,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3720,First-line supervisors of firefighting and prevention workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3725,First-line supervisors of security workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3740,Firefighters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3750,Fire inspectors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3801,Bailiffs,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3802,Correctional officers and jailers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3820,Detectives and criminal investigators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3840,Parking enforcement workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3870,Police officers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3900,Animal control workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3910,Private detectives and investigators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3930,Security guards and gambling surveillance officers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3940,Crossing guards and flaggers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3945,Transportation security screeners,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3946,School bus monitors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,3960,Other protective service workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4000,Chefs and head cooks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4010,First-line supervisors of food preparation and serving workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4020,Cooks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4030,Food preparation workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4040,Bartenders,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4055,Fast food and counter workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4110,Waiters and waitresses,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4120,"Food servers, nonrestaurant",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4130,Dining room and cafeteria attendants and bartender helpers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4140,Dishwashers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4150,"Hosts and hostesses, restaurant, lounge, and coffee shop",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4160,"Food preparation and serving related workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4200,First-line supervisors of housekeeping and janitorial workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4210,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4220,Janitors and building cleaners,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4230,Maids and housekeeping cleaners,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4240,Pest control workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4251,Landscaping and groundskeeping workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4252,Tree trimmers and pruners,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4255,Other grounds maintenance workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4330,Supervisors of personal care and service workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4340,Animal trainers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4350,Animal caretakers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4400,Gambling services workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4420,"Ushers, lobby attendants, and ticket takers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4435,Other entertainment attendants and related workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4461,"Embalmers, crematory operators and funeral attendants",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4465,"Morticians, undertakers, and funeral arrangers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4500,Barbers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4510,"Hairdressers, hairstylists, and cosmetologists",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4521,Manicurists and pedicurists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4522,Skincare specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4525,Other personal appearance workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4530,"Baggage porters, bellhops, and concierges",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4540,Tour and travel guides,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4600,Childcare workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4621,Exercise trainers and group fitness instructors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4622,Recreation workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4640,Residential advisors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4655,"Personal care and service workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4700,First-Line supervisors of retail sales workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4710,First-Line supervisors of non-retail sales workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4720,Cashiers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4740,Counter and rental clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4750,Parts salespersons,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4760,Retail salespersons,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4800,Advertising sales agents,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4810,Insurance sales agents,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4820,"Securities, commodities, and financial services sales agents",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4830,Travel agents,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4840,"Sales representatives of services, except advertising, insurance, financial services, and travel",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4850,"Sales representatives, wholesale and manufacturing",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4900,"Models, demonstrators, and product promoters",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4920,Real estate brokers and sales agents,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4930,Sales engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4940,Telemarketers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4950,"Door-to-door sales workers, news and street vendors, and related workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,4965,"Sales and related workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5000,First-Line supervisors of office and administrative support workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5010,"Switchboard operators, including answering service",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5020,Telephone operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5040,"Communications equipment operators, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5100,Bill and account collectors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5110,Billing and posting clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5120,"Bookkeeping, accounting, and auditing clerks",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5140,Payroll and timekeeping clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5150,Procurement clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5160,Tellers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5165,"Financial clerks, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5220,"Court, municipal, and license clerks",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5230,"Credit authorizers, checkers, and clerks",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5240,Customer service representatives,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5250,"Eligibility interviewers, government programs",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5260,File clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5300,"Hotel, motel, and resort desk clerks",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5310,"Interviewers, except eligibility and loan",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5320,"Library assistants, clerical",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5330,Loan interviewers and clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5340,New accounts clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5350,Order clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5360,"Human resources assistants, except payroll and timekeeping",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5400,Receptionists and information clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5410,Reservation and transportation ticket agents and travel clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5420,"Information and record clerks, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5500,Cargo and freight agents,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5510,Couriers and messengers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5521,Public safety telecommunicators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5522,"Dispatchers, except police, fire, and ambulance",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5530,"Meter readers, utilities",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5540,Postal service clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5550,Postal service mail carriers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5560,"Postal service mail sorters, processors, and processing machine operators",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5600,"Production, planning, and expediting clerks",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5610,"Shipping, receiving, and inventory clerks",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5630,"Weighers, measurers, checkers, and samplers, recordkeeping",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5710,Executive secretaries and executive administrative assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5720,Legal secretaries and administrative assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5730,Medical secretaries and administrative assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5740,"Secretaries and administrative assistants, except legal, medical, and executive",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5810,Data entry keyers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5820,Word processors and typists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5840,Insurance claims and policy processing clerks,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5850,"Mail clerks and mail machine operators, except postal service",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5860,"Office clerks, general",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5900,"Office machine operators, except computer",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5910,Proofreaders and copy markers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5920,Statistical assistants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,5940,"Office and administrative support workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6005,"First-line supervisors of farming, fishing, and forestry workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6010,Agricultural inspectors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6040,"Graders and sorters, agricultural products",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6050,Miscellaneous agricultural workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6115,Fishing and hunting workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6120,Forest and conservation workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6130,Logging workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6200,First-line supervisors of construction trades and extraction workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6210,Boilermakers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6220,"Brickmasons, blockmasons, and stonemasons",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6230,Carpenters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6240,"Carpet, floor, and tile installers and finishers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6250,"Cement masons, concrete finishers, and terrazzo workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6260,Construction laborers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6305,Construction equipment operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6330,"Drywall installers, ceiling tile installers, and tapers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6355,Electricians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6360,Glaziers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6400,Insulation workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6410,Painters and paperhangers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6441,Pipelayers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6442,"Plumbers, pipefitters, and steamfitters",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6460,Plasterers and stucco masons,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6515,Roofers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6520,Sheet metal workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6530,Structural iron and steel workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6540,Solar photovoltaic installers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6600,"Helpers, construction trades",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6660,Construction and building inspectors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6700,Elevator and escalator installers and repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6710,Fence erectors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6720,Hazardous materials removal workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6730,Highway maintenance workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6740,Rail-track laying and maintenance equipment operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6765,Miscellaneous construction and related workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6800,"Derrick, rotary drill, and service unit operators, oil and gas",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6825,"Earth drillers, except oil and gas",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6835,"Explosives workers, ordnance handling experts, and blasters",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6850,Underground mining machine operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,6950,Other extraction workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7000,"First-line supervisors of mechanics, installers, and repairers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7010,"Computer, automated teller, and office machine repairers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7020,Radio and telecommunications equipment installers and repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7030,Avionics technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7040,"Electric motor, power tool, and related repairers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7100,"Electrical and electronics repairers, industrial and utility",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7120,Audiovisual equipment installers and repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7130,Security and fire alarm systems installers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7140,Aircraft mechanics and service technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7150,Automotive body and related repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7160,Automotive glass installers and repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7200,Automotive service technicians and mechanics,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7210,Bus and truck mechanics and diesel engine specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7220,Heavy vehicle and mobile equipment service technicians and mechanics,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7240,Small engine mechanics,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7260,"Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7300,Control and valve installers and repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7315,"Heating, air conditioning, and refrigeration mechanics and installers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7320,Home appliance repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7330,Industrial and refractory machinery mechanics,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7340,"Maintenance and repair workers, general",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7350,"Maintenance workers, machinery",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7360,Millwrights,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7410,Electrical power-line installers and repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7420,Telecommunications line installers and repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7430,Precision instrument and equipment repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7510,"Coin, vending, and amusement machine servicers and repairers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7540,Locksmiths and safe repairers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7560,Riggers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7610,"Helpers--installation, maintenance, and repair workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7640,"Other installation, maintenance, and repair workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7700,First-line supervisors of production and operating workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7720,"Electrical, electronics, and electromechanical assemblers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7730,Engine and other machine assemblers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7740,Structural metal fabricators and fitters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7750,Other assemblers and fabricators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7800,Bakers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7810,"Butchers and other meat, poultry, and fish processing workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7830,"Food and tobacco roasting, baking, and drying machine operators and tenders",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7840,Food batchmakers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7850,Food cooking machine operators and tenders,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7855,"Food processing workers, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7905,Computer numerically controlled tool operators and programmers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7925,"Forming machine setters, operators, and tenders, metal and plastic",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,7950,"Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8000,"Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8025,"Other machine tool setters, operators, and tenders, metal and plastic",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8030,Machinists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8040,"Metal furnace operators, tenders, pourers, and casters",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8100,"Molders and molding machine setters, operators, and tenders, metal and plastic",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8130,Tool and die makers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8140,"Welding, soldering, and brazing workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8225,Other metal workers and plastic workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8250,Prepress technicians and workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8255,Printing press operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8256,Print binding and finishing workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8300,Laundry and dry-cleaning workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8310,"Pressers, textile, garment, and related materials",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8320,Sewing machine operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8335,Shoe and leather workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8350,"Tailors, dressmakers, and sewers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8365,"Textile machine setters, operators, and tenders",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8450,Upholsterers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8465,"Other textile, apparel, and furnishings workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8500,Cabinetmakers and bench carpenters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8510,Furniture finishers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8530,"Sawing machine setters, operators, and tenders, wood",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8540,"Woodworking machine setters, operators, and tenders, except sawing",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8555,Other woodworkers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8600,"Power plant operators, distributors, and dispatchers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8610,Stationary engineers and boiler operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8620,Water and wastewater treatment plant and system operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8630,Miscellaneous plant and system operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8640,"Chemical processing machine setters, operators, and tenders",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8650,"Crushing, grinding, polishing, mixing, and blending workers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8710,Cutting workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8720,"Extruding, forming, pressing, and compacting machine setters, operators, and tenders",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8730,"Furnace, kiln, oven, drier, and kettle operators and tenders",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8740,"Inspectors, testers, sorters, samplers, and weighers",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8750,Jewelers and precious stone and metal workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8760,Dental and ophthalmic laboratory technicians and medical appliance technicians,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8800,Packaging and filling machine operators and tenders,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8810,Painting workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8830,Photographic process workers and processing machine operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8850,Adhesive bonding machine operators and tenders,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8910,Etchers and engravers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8920,"Molders, shapers, and casters, except metal and plastic",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8930,"Paper goods machine setters, operators, and tenders",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8940,Tire builders,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8950,Helpers--production workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,8990,Other production workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9005,Supervisors of transportation and material moving workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9030,Aircraft pilots and flight engineers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9040,Air traffic controllers and airfield operations specialists,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9050,Flight attendants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9110,"Ambulance drivers and attendants, except emergency medical technicians",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9121,"Bus drivers, school",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9122,"Bus drivers, transit and intercity",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9130,Driver/sales workers and truck drivers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9141,Shuttle drivers and chauffeurs,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9142,Taxi drivers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9150,"Motor vehicle operators, all other",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9210,Locomotive engineers and operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9240,Railroad conductors and yardmasters,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9265,Other rail transportation workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9300,Sailors and marine oilers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9310,Ship and boat captains and operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9350,Parking attendants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9365,Transportation service attendants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9410,Transportation inspectors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9415,Passenger attendants,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9430,Other transportation workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9510,Crane and tower operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9570,"Conveyor, dredge, and hoist and winch operators",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9600,Industrial truck and tractor operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9610,Cleaners of vehicles and equipment,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9620,"Laborers and freight, stock, and material movers, hand",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9630,Machine feeders and offbearers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9640,"Packers and packagers, hand",https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9645,Stockers and order fillers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9650,Pumping station operators,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9720,Refuse and recyclable material collectors,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9760,Other material moving workers,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+OCC,9840,Armed Forces,https://cps.ipums.org/cps/codes/occ_2020_codes.shtml
+IND,0000,N/A (not applicable),https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0170,Crop production,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0180,Animal production,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0190,Forestry except logging,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0270,Logging,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0280,"Fishing, hunting, and trapping",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0290,Support activities for agriculture and forestry,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0370,Oil and gas extraction,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0380,Coal mining,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0390,Metal ore mining,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0470,Nonmetallic mineral mining and quarrying,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0490,Support activities for mining,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0570,"Electric power generation, transmission and distribution",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0580,Natural gas distribution,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0590,"Electric and gas, and other combinations",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0670,"Water, steam, air conditioning, and irrigation systems",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0680,Sewage treatment facilities,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0690,Not specified utilities,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,0770,Construction,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1070,"Animal food, grain, and oilseed milling",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1080,Sugar and confectionery products,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1090,Fruit and vegetable preserving and specialty food manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1170,Dairy product manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1180,Animal slaughtering and processing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1190,Retail bakeries,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1270,"Bakeries and tortilla manufacturing, except retail",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1280,"Seafood and other miscellaneous foods, n.e.c.",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1290,Not specified food industries,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1370,Beverage manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1390,Tobacco manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1470,"Fiber, yarn, and thread mills",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1480,"Fabric mills, except knitting mills",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1490,Textile and fabric finishing and coating mills,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1570,Carpet and rug mills,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1590,"Textile product mills, except carpet and rug",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1670,"Knitting mills, and apparel knitting mills",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1691,"Cut and sew, and apparel accessories and other apparel manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1770,Footwear manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1790,Leather tanning and finishing and other leather and allied products manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1870,"Pulp, paper, and paperboard mills",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1880,Paperboard containers and boxes,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1890,Miscellaneous paper and pulp products,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,1990,Printing and related support activities,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2070,Petroleum refining,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2090,Miscellaneous petroleum and coal products,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2170,"Resin, synthetic rubber and fibers, and filaments manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2180,Agricultural chemical manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2190,Pharmaceutical and medicine manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2270,"Paint, coating, and adhesives manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2280,"Soap, cleaning compound, and cosmetic manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2290,Industrial and miscellaneous chemicals,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2370,Plastics product manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2380,Tire manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2390,"Rubber product, except tire, manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2470,"Pottery, ceramics, and plumbing fixture manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2480,Structural clay product manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2490,Glass and glass product manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2570,"Cement, concrete, lime, and gypsum product manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2590,Miscellaneous nonmetallic mineral product manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2670,Iron and steel mills and steel product manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2680,Aluminum production and processing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2690,Nonferrous metal (except aluminum) production and processing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2770,Foundries,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2780,Metal forgings and stampings,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2790,Cutlery and hand tool manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2870,"Structural metals, and boiler, tank, and shipping container manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2880,"Machine shops; turned product; screw, nut, and bolt manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2890,"Coating, engraving, heat treating and allied activities",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2970,Ordnance,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2980,Miscellaneous fabricated metal products manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,2990,Not specified metal industries,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3070,Agricultural implement manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3080,"Construction, and mining and oil and gas field machinery manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3095,Commercial and service industry machinery manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3170,Metalworking machinery manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3180,"Engines, turbines, and power transmission equipment manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3291,"Machinery manufacturing, n.e.c. or not specified",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3365,Computer and peripheral equipment manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3370,"Communications, and audio and video equipment manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3380,"Navigational, measuring, electromedical, and control instruments manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3390,"Electronic component and product manufacturing, n.e.c.",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3470,Household appliance manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3490,"Electrical lighting and electrical equipment manufacturing, and other electrical component manufacturing, n.e.c.",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3570,Motor vehicles and motor vehicle equipment manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3580,Aircraft and parts manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3590,Aerospace product and parts manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3670,Railroad rolling stock manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3680,Ship and boat building,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3690,Other transportation equipment manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3770,Sawmills and wood preservation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3780,"Veneer, plywood, and engineered wood products",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3790,Prefabricated wood buildings and mobile homes,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3875,Miscellaneous wood products,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3895,Furniture and related product manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3960,Medical equipment and supplies manufacturing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3970,"Sporting and athletic goods, and doll, toy and game manufacturing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3980,"Miscellaneous manufacturing, n.e.c.",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,3990,Not specified manufacturing industries,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4070,"Motor vehicles, parts and supplies, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4080,"Furniture and home furnishing, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4090,"Lumber and other construction materials, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4170,"Professional and commercial equipment and supplies, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4180,"Metals and minerals, except petroleum, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4195,"Electrical and electronic goods, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4265,"Hardware, plumbing and heating equipment, and supplies, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4270,"Machinery, equipment, and supplies, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4280,"Recyclable material, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4290,"Miscellaneous durable goods, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4370,"Paper and paper products, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4380,"Drugs, sundries, and chemical and allied products, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4390,"Apparel, piece goods, and notions, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4470,"Groceries and related products, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4480,"Farm product raw materials, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4490,"Petroleum and petroleum products, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4560,"Alcoholic beverages, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4570,"Farm supplies, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4580,"Miscellaneous nondurable goods, merchant wholesalers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4585,"Wholesale electronics markets, agents and brokers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4590,Not specified wholesale trade,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4670,Automobile dealers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4680,Other motor vehicle dealers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4690,"Auto parts, accessories, and tire stores",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4770,Furniture and home furnishings stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4780,Household appliance stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4795,Electronics stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4870,Building material and supplies dealers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4880,Hardware stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4890,Lawn and garden equipment and supplies stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4971,Supermarkets and other grocery (except convenience) stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4972,Convenience Stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4980,Specialty food stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,4990,"Beer, wine, and liquor stores",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5070,Pharmacies and drug stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5080,"Health and personal care, except drug, stores",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5090,Gasoline stations,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5170,Clothing stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5180,Shoe stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5190,"Jewelry, luggage, and leather goods stores",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5275,"Sporting goods, camera, and hobby and toy stores",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5280,"Sewing, needlework and piece goods stores",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5295,Musical instrument and supplies stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5370,Book stores and news dealers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5381,Department stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5391,"General merchandise stores, including warehouse clubs and supercenters",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5470,Florists,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5480,Office supplies and stationery stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5490,Used merchandise stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5570,"Gift, novelty, and souvenir shops",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5580,Miscellaneous retail stores,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5593,Electronic shopping and mail-order houses,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5670,Vending machine operators,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5680,Fuel dealers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5690,Other direct selling establishments,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,5790,Not specified retail trade,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6070,Air transportation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6080,Rail transportation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6090,Water transportation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6170,Truck transportation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6180,Bus service and urban transit,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6190,Taxi and limousine service,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6270,Pipeline transportation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6280,Scenic and sightseeing transportation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6290,Services incidental to transportation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6370,Postal Service,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6380,Couriers and messengers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6390,Warehousing and storage,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6470,Newspaper publishers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6480,"Periodical, book, and directory publishers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6490,Software publishers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6570,Motion pictures and video industries,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6590,Sound recording industries,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6670,Broadcasting (except internet),https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6672,Internet publishing and broadcasting and web search portals,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6680,Wired telecommunications carriers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6690,"Telecommunications, except wired telecommunications carriers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6695,"Data processing, hosting, and related services",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6770,Libraries and archives,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6780,"Other information services, except libraries and archives, and internet publishing and broadcasting and web search portals",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6870,Banking and related activities,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6880,"Savings institutions, including credit unions",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6890,Non-depository credit and related activities,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6970,"Securities, commodities, funds, trusts, and other financial investments",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6991,Insurance carriers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,6992,"Agencies, brokerages, and other insurance related activities",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7071,"Lessors of real estate, and offices of real estate agents and brokers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7072,"Real estate property managers, offices of real estate appraisers, and other activities related to real estate",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7080,Automotive equipment rental and leasing,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7181,Other consumer goods rental,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7190,"Commercial, industrial, and other intangible assets rental and leasing",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7270,Legal services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7280,"Accounting, tax preparation, bookkeeping and payroll services",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7290,"Architectural, engineering, and related services",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7370,Specialized design services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7380,Computer systems design and related services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7390,"Management, scientific and technical consulting services",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7460,Scientific research and development services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7470,Advertising and related services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7480,Veterinary services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7490,"Other professional, scientific and technical services",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7570,Management of companies and enterprises,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7580,Employment services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7590,Business support services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7670,Travel arrangements and reservation services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7680,Investigation and security services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7690,Services to buildings and dwellings (except cleaning during construction and immediately after construction),https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7770,Landscaping services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7780,Other administrative and other support services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7790,Waste management and remediation services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7860,Elementary and secondary schools,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7870,"Colleges and universities, including junior colleges",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7880,"Business, technical, and trade schools and training",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7890,"Other schools and instruction, and educational support services",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7970,Offices of physicians,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7980,Offices of dentists,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,7990,Office of chiropractors,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8070,Offices of optometrists,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8080,Offices of other health practitioners,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8090,Outpatient care centers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8170,Home health care services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8180,Other health care services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8191,"General medical and surgical hospitals, and specialty (except psychiatric and substance abuse) hospitals",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8192,Psychiatric and substance abuse hospitals,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8270,Nursing care facilities (skilled nursing facilities),https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8290,"Residential care facilities, except skilled nursing facilities",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8370,Individual and family services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8380,"Community food and housing, and emergency services",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8390,Vocational rehabilitation services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8470,Child day care services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8561,Performing arts companies,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8562,Spectator sports,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8563,"Promoters of performing arts, sports, and similar events, agents and managers for artists, athletes, entertainers, and other public figures",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8564,"Independent artists, writers, and performers",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8570,"Museums, art galleries, historical sites, and similar institutions",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8580,Bowling centers,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8590,"Other amusement, gambling, and recreation industries",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8660,Traveler accommodation,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8670,"Recreational vehicle parks and camps, and rooming and boarding houses, dormitories, and workers' camps",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8680,Restaurants and other food services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8690,"Drinking places, alcoholic beverages",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8770,Automotive repair and maintenance,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8780,Car washes,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8790,Electronic and precision equipment repair and maintenance,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8870,Commercial and industrial machinery and equipment repair and maintenance,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8891,Personal and household goods repair and maintenance,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8970,Barber shops,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8980,Beauty salons,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,8990,Nail salons and other personal care services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9070,Dry cleaning and laundry services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9080,"Funeral homes, and cemeteries and crematories",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9090,Other personal services,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9160,Religious organizations,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9170,"Civic, social, advocacy organizations, and grantmaking and giving services",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9180,Labor unions,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9190,"Business, professional, political, and similar organizations",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9290,Private households,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9370,Executive offices and legislative bodies,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9380,Public finance activities,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9390,Other general government and support,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9470,"Justice, public order, and safety activities",https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9480,Administration of human resource programs,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9490,Administration of environmental quality and housing programs,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9570,Administration of economic programs and space research,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9590,National security and international affairs,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
+IND,9890,Armed Forces,https://cps.ipums.org/cps/codes/ind_2020_codes.shtml
