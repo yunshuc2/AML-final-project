@@ -1,0 +1,4 @@
+"Test_subset","N","OLS_MSE","Selected_model_MSE"
+"All test observations",9244,0.11652128219751,0.109283379008288
+"Observed hourly wage at least USD 1",9243,0.113386279928974,0.106902962167257
+"No derived topcode flag",9032,0.102973276298781,0.0966870143235945

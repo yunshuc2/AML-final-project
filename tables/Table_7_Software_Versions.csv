@@ -1,0 +1,6 @@
+"Package","Version"
+"R","R version 4.5.1 (2025-06-13)"
+"glmnet","4.1.10"
+"rpart","4.1.24"
+"ranger","0.18.0"
+"gbm","2.3.1"

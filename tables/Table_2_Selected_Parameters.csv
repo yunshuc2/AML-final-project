@@ -1,0 +1,7 @@
+"Model","Selected_specification"
+"OLS","No tuning"
+"Lasso","lambda = 0.00004051"
+"Ridge","lambda = 0.00004051"
+"Regression tree","cp = 0.001"
+"Random forest","mtry = 3; node size = 40; trees = 400"
+"Boosting","depth = 5; trees = 600; shrinkage = 0.05"

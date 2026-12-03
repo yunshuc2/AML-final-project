@@ -1,0 +1,16 @@
+# Export the seven paper tables as ordinary CSVs for sharing in Drive.
+source("R/analysis.R")
+z <- run_analysis()
+dir.create("tables",showWarnings=FALSE)
+write_table <- function(x,name) write.csv(x,file.path("tables",name),row.names=FALSE,na="")
+write_table(data.frame(Variable=rownames(z$summary_table),z$summary_table,row.names=NULL),"Table_1_Weighted_Descriptive_Statistics.csv")
+p<-z$parameters
+selected<-data.frame(Model=model_names,Selected_specification=c("No tuning",sprintf("lambda = %.8f",p$Lasso$lambda),sprintf("lambda = %.8f",p$Ridge$lambda),paste("cp =",p[["Regression tree"]]$cp),sprintf("mtry = %d; node size = %d; trees = 400",p[["Random forest"]]$mtry,p[["Random forest"]]$min_node_size),sprintf("depth = %d; trees = %d; shrinkage = 0.05",p$Boosting$depth,p$Boosting$n_trees)))
+write_table(selected,"Table_2_Selected_Parameters.csv")
+write_table(z$comparison[,c("Model","CV_MSE","Test_MSE","Test_MAE","Test_R2","Improvement_vs_OLS_pct")],"Table_3_Model_Comparison.csv")
+write_table(z$comparison[,c("Model","Test_MSE","Weighted_test_MSE")],"Table_4_Weighted_Test_Evaluation.csv")
+write_table(data.frame(Test_subset=rownames(z$sensitivity),z$sensitivity,row.names=NULL),"Table_5_Sensitivity_Checks.csv")
+write_table(z$subgroup,"Table_6_Subgroup_Errors.csv")
+packages<-c("glmnet","rpart","ranger","gbm")
+write_table(data.frame(Package=c("R",packages),Version=c(R.version$version.string,vapply(packages,function(p)as.character(packageVersion(p)),character(1)))),"Table_7_Software_Versions.csv")
+cat("Exported seven paper tables to tables/.\n")

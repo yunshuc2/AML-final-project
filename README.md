@@ -22,6 +22,7 @@ The first run fits all six model families. Subsequent runs reuse results only wh
 - `data/category_codes.csv`: categorical labels from the extract dictionary; these contain no person-level records. The local project also retains a copy of the public IPUMS detailed occupation/industry labels for reference.
 - `results/model_comparison.csv`, `results/cv_grid_results.csv`: aggregate evaluation and tuning results.
 - `references.bib`: sources cited in the paper.
+- `export_paper_tables.R`: exports the seven numbered paper tables to `tables/`; run `source("export_paper_tables.R")` after regenerating the analysis if needed.
 
 IDs, weights, duplicate wage columns, derived wage flags, and split/fold columns are excluded from the predictor set. Continuous-variable standardization is learned by glmnet within each training fold. Tree methods use unordered grouped factors; linear models use treatment dummy coding. No additional winsorization or wage trimming is used in primary fitting.
 
